@@ -1,6 +1,6 @@
 # Assylum Labs
 
-![GitHub banner2](../assets/cover.png)
+![GitHub banner2](../assets/cover-wide.png)
 
 ## What is Assylum?
 Assylum Labs is a group of Solana devs building the stuff nobody else wants to touch—the high-value, low-priority problems that slip through the cracks because they're either too niche, too technical, or just not sexy enough for the big teams to care about.
